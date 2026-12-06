@@ -1,1 +1,2 @@
 primera linea del archivo notas
+ññ           esta es la segunda linea
